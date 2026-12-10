@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>회원가입 폼</title>
+	</head>
+	<body>
+		<h1>회원가입</h1>
+
+		<form>
+			<p>
+				<label for="name">이름</label>
+				<input
+					type="text"
+					id="name"
+					name="name"
+					placeholder="이름 입력"
+					required
+				/>
+			</p>
+			<p>
+				<label for="email">이메일</label>
+				<input
+					type="email"
+					id="email"
+					name="email"
+					placeholder="user@example.com"
+					required
+				/>
+			</p>
+			<p>
+				<label for="password">비밀번호</label>
+				<input
+					type="password"
+					id="password"
+					name="password"
+					placeholder="비밀번호 입력"
+					required
+				/>
+			</p>
+			<p>
+				<label for="birth">생년월일</label>
+				<input type="date" id="birth" name="birth" required />
+			</p>
+			<p>
+				<label for="dept">소속</label>
+				<select id="dept" name="dept" required>
+					<option value="" selected disabled>-- 선택하세요 --</option>
+					<option value="d1">운영 부서</option>
+					<option value="d2">기술 부서</option>
+					<option value="d3">기획 부서</option>
+				</select>
+			</p>
+
+			<h4>역할</h4>
+			<label
+				><input type="radio" name="role" value="admin" required /> 관리자</label
+			>
+			<label><input type="radio" name="role" value="staff" /> 직원</label>
+			<label><input type="radio" name="role" value="guest" /> 방문자</label>
+
+			<h4>관심 기능</h4>
+			<label
+				><input type="checkbox" name="feat" value="dashboard" /> 대시보드</label
+			>
+			<label><input type="checkbox" name="feat" value="alert" /> 알림</label>
+			<label><input type="checkbox" name="feat" value="report" /> 보고서</label>
+
+			<p><label for="memo">비고</label></p>
+			<textarea
+				id="memo"
+				name="memo"
+				rows="4"
+				placeholder="추가 정보를 입력하세요"
+			></textarea>
+			<p>
+				<button type="submit">등록</button> <button type="reset">초기화</button>
+			</p>
+		</form>
+	</body>
+</html>

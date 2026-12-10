@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>온라인 문의 폼</title>
+	</head>
+	<body>
+		<h1>제품 문의 / 서비스 불편 신고</h1>
+
+		<form>
+			<fieldset>
+				<legend>문의 내용 입력</legend>
+				<p>
+					<label for="kind">문의 유형</label>
+					<select id="kind" name="kind" required>
+						<option value="" selected disabled>-- 문의 유형 선택 --</option>
+						<option value="product">제품 문의</option>
+						<option value="complaint">서비스 불편 신고</option>
+						<option value="other">기타</option>
+					</select>
+				</p>
+			</fieldset>
+
+			<fieldset>
+				<legend>심각도</legend>
+				<label
+					><input type="radio" name="severity" value="low" required />
+					낮음</label
+				>
+				<label
+					><input type="radio" name="severity" value="medium" /> 보통</label
+				>
+				<label><input type="radio" name="severity" value="high" /> 높음</label>
+			</fieldset>
+
+			<p>
+				<label for="occurred">발생 날짜</label>
+				<input type="date" id="occurred" name="occurred" required />
+			</p>
+			<p><label for="detail">문의 내용</label></p>
+			<textarea
+				id="detail"
+				name="detail"
+				rows="6"
+				placeholder="내용을 작성해주세요"
+				required
+			></textarea>
+			<p>
+				<label for="attach">증빙 파일 첨부 (PDF 또는 이미지)</label>
+				<input id="attach" type="file" name="attach" accept=".pdf,image/*" />
+			</p>
+			<p>
+				<button type="submit">제출</button> <button type="reset">초기화</button>
+			</p>
+		</form>
+	</body>
+</html>
