@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>inline_block</title>
+		<style>
+			.orange {
+				height: 200px;
+				background-color: orange;
+			}
+
+			.orange div {
+				width: 200px;
+				height: 100px;
+				display: inline-block;
+				margin-right: 30px;
+			}
+
+			.orange div:first-child {
+				background-color: red;
+			}
+			.orange div:nth-child(2) {
+				background-color: yellow;
+			}
+			.orange div:last-child {
+				background-color: green;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="orange">
+			<div>HTML</div>
+			<div>CSS</div>
+			<div>Javascript</div>
+		</div>
+	</body>
+</html>

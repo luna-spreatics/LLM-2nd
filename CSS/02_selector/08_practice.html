@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>건의 사항</title>
+		<style>
+			h3:hover {
+				background-color: #333;
+				color: white;
+			}
+			textarea:focus {
+				background-color: #fff2cc;
+			}
+			/* input[value='red']:checked + span {
+				background-color: red;
+			} */
+			input:checked + span.red {
+				background-color: red;
+			}
+			input:checked + span.blue {
+				background-color: blue;
+			}
+			button:active {
+				background-color: #333;
+				color: white;
+			}
+		</style>
+	</head>
+	<body>
+		<form>
+			<h3>건의 사항</h3>
+			<textarea
+				rows="8"
+				cols="40"
+				placeholder="건의 내용을 입력하세요"
+			></textarea>
+			<p>
+				<label>
+					<input type="checkbox" value="red" />
+					<span class="red">빨강</span>
+				</label>
+				<label>
+					<input type="checkbox" value="blue" />
+					<span>파랑</span>
+				</label>
+				<label>
+					<input type="checkbox" value="yellow" />
+					<span>노랑</span>
+				</label>
+			</p>
+			<button type="button">제출</button>
+		</form>
+	</body>
+</html>
